@@ -36,6 +36,15 @@ Format - jeśli format odpowiedzi ma być specjalny możemy to podać w wiadomo�
 Ton - przykładowo: formalny, dowcipny. 
 
 Konstruując prompt z użyciem tych elementów możemy uzyskać znacznie dokładniejszą odpowiedź. Nie trzeba tych elementów specjalnie wyróżniać, wystarczy użyć tych elementów podczas konstruowania zwykłej wiadomości.
+
+[Porady promptowania Claude](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview)
+- Bądź dokładny i konkretny
+- Używaj przykładów
+- Daj Claudowi przestrzeń do myślenia
+- Używaj tagów XML
+- Daj Claudowi rolę
+- Uzupełnij odpowiedź Claude’a
+- Łącz skomplikowane prompty
 ## Prompty Systemowe
 
 Prompty systemowe to sposób na kontrolowanie zachowania czatu, określa On jakie zadanie model ma rozwiązywać, jak odpowiadać. Najprostszym sposobem na wykorzystanie tej funkcjonalności są [Gemy](https://gemini.google.com/gems/view) w Gemini.
@@ -175,3 +184,16 @@ Wykorzystanie tego protokołu różni się w zależności od czatu do którego s
 - [Claude i Notion](https://youtu.be/NMmDnYKD0fE?si=rp-K4wybOmfQLTQa) (teraz można to zrobić 1 kliknięciem)
 - [Claude i Obsidian ](https://youtu.be/VeTnndXyJQI?si=AhX0PXMB79NZGndc)
 
+# Ai w kodzie
+
+Aby komunikować się z kodu musimy wykonać 3 rzeczy:
+1. uzyskać klucz API
+2. stworzyć instancję klienta 
+3. skonstruować wiadomość, która będzie wysłana
+
+**Uzyskanie klucza**
+
+Żeby uzyskać klucz musimy mieć stworzone konto na portalu - https://platform.openai.com/
+Następnie klucze możemy znaleźć po [tym](https://platform.openai.com/api-keys) linkiem. Nasza subskrypcja musi być zasilona pewną ilością środków. Możemy skonfigurować limity na wykorzystanie naszych kredytów.
+
+Opłata będzie liczona na podstawie wykorzystanych tokenów, a
